@@ -30,8 +30,8 @@ Overall score: **5.3 / 10**
 
 Lowest-scoring checks:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Security-Policy** (0/10) — security policy file not detected
 
 ## Source
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 29,802 · **Forks**: 2,633 · **Open issues**: 1,738 · **Contributors**: 196
+- **Stars**: 29,806 · **Forks**: 2,635 · **Open issues**: 1,739 · **Contributors**: 196
 
 ## Totals (cumulative)
 
-- **Releases**: 137 · **Merged PRs**: 4461 · **Open PRs**: 618 · **Closed issues**: 1352 · **Open issues**: 386 · **Commits**: 4682
+- **Releases**: 137 · **Merged PRs**: 4461 · **Open PRs**: 619 · **Closed issues**: 1352 · **Open issues**: 387 · **Commits**: 4682
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 2 | 41 | 0 | 9 | 0 |
-| last60d | 2026-09-30 | 0 | 35 | 111 | 0 | 33 | 0 |
-| 90d | 2026-08-31 | 0 | 86 | 158 | 1 | 52 | 0 |
-| last180d | 2026-06-02 | 0 | 270 | 328 | 7 | 96 | 0 |
-| 360d | 2025-12-04 | 22 | 1061 | 471 | 40 | 161 | 0 |
-| last720d | 2024-12-09 | 67 | 2955 | 567 | 258 | 262 | 2724 |
+| 30d | 2026-10-31 | 0 | 2 | 38 | 0 | 9 | 3 |
+| last60d | 2026-10-01 | 0 | 31 | 105 | 0 | 33 | 17 |
+| 90d | 2026-09-01 | 0 | 84 | 158 | 1 | 53 | 55 |
+| last180d | 2026-06-03 | 0 | 263 | 328 | 7 | 97 | 227 |
+| 360d | 2025-12-05 | 22 | 1047 | 472 | 39 | 162 | 923 |
+| last720d | 2024-12-10 | 67 | 2946 | 567 | 257 | 263 | 2721 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for chroma lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T08:10:03Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T11:08:35Z._

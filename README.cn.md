@@ -30,8 +30,8 @@ x install chroma
 
 评分最低的几项:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Security-Policy** (0/10) — security policy file not detected
 
 ## 源代码
@@ -47,22 +47,22 @@ x install chroma
 
 ## 流行度
 
-- **Star**: 29,802 · **Fork**: 2,633 · **开放 issue**: 1,738 · **贡献者**: 196
+- **Star**: 29,806 · **Fork**: 2,635 · **开放 issue**: 1,739 · **贡献者**: 196
 
 ## 累计统计
 
-- **发布数**: 137 · **已合并 PR**: 4461 · **开放 PR**: 618 · **已关闭 issue**: 1352 · **开放 issue**: 386 · **提交数**: 4682
+- **发布数**: 137 · **已合并 PR**: 4461 · **开放 PR**: 619 · **已关闭 issue**: 1352 · **开放 issue**: 387 · **提交数**: 4682
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 2 | 41 | 0 | 9 | 0 |
-| last60d | 2026-09-30 | 0 | 35 | 111 | 0 | 33 | 0 |
-| 90d | 2026-08-31 | 0 | 86 | 158 | 1 | 52 | 0 |
-| last180d | 2026-06-02 | 0 | 270 | 328 | 7 | 96 | 0 |
-| 360d | 2025-12-04 | 22 | 1061 | 471 | 40 | 161 | 0 |
-| last720d | 2024-12-09 | 67 | 2955 | 567 | 258 | 262 | 2724 |
+| 30d | 2026-10-31 | 0 | 2 | 38 | 0 | 9 | 3 |
+| last60d | 2026-10-01 | 0 | 31 | 105 | 0 | 33 | 17 |
+| 90d | 2026-09-01 | 0 | 84 | 158 | 1 | 53 | 55 |
+| last180d | 2026-06-03 | 0 | 263 | 328 | 7 | 97 | 227 |
+| 360d | 2025-12-05 | 22 | 1047 | 472 | 39 | 162 | 923 |
+| last720d | 2024-12-10 | 67 | 2946 | 567 | 257 | 263 | 2721 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ chroma 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T08:10:06Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T11:08:36Z._
