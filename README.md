@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 29,829 · **Forks**: 2,646 · **Open issues**: 1,740 · **Contributors**: 196
+- **Stars**: 29,828 · **Forks**: 2,649 · **Open issues**: 1,740 · **Contributors**: 196
 
 ## Totals (cumulative)
 
-- **Releases**: 137 · **Merged PRs**: 4461 · **Open PRs**: 629 · **Closed issues**: 1352 · **Open issues**: 388 · **Commits**: 4682
+- **Releases**: 137 · **Merged PRs**: 4461 · **Open PRs**: 627 · **Closed issues**: 1352 · **Open issues**: 388 · **Commits**: 4682
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 2 | 46 | 0 | 9 | 3 |
-| last60d | 2026-10-05 | 0 | 27 | 110 | 0 | 34 | 17 |
-| 90d | 2026-09-05 | 0 | 78 | 169 | 1 | 52 | 55 |
-| last180d | 2026-06-07 | 0 | 259 | 331 | 6 | 97 | 227 |
-| 360d | 2025-12-09 | 22 | 1027 | 479 | 36 | 159 | 923 |
-| last720d | 2024-12-14 | 67 | 2931 | 574 | 255 | 263 | 2700 |
+| 30d | 2026-11-05 | 0 | 2 | 44 | 0 | 9 | 3 |
+| last60d | 2026-10-06 | 0 | 24 | 108 | 0 | 33 | 17 |
+| 90d | 2026-09-06 | 0 | 78 | 166 | 1 | 51 | 55 |
+| last180d | 2026-06-08 | 0 | 259 | 329 | 6 | 97 | 227 |
+| 360d | 2025-12-10 | 22 | 1017 | 476 | 35 | 158 | 923 |
+| last720d | 2024-12-15 | 67 | 2931 | 572 | 255 | 263 | 2700 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for chroma lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T03:21:38Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:19:55Z._
