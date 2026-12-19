@@ -47,22 +47,35 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 29,906 · **Forks**: 2,671 · **Open issues**: 1,757 · **Contributors**: 196
+- **Stars**: 29,910 · **Forks**: 2,673 · **Open issues**: 1,755 · **Contributors**: 196
 
 ## Totals (cumulative)
 
-- **Releases**: 137 · **Merged PRs**: 4461 · **Open PRs**: 646 · **Closed issues**: 1352 · **Open issues**: 405 · **Commits**: 4682
+- **Releases**: 137 · **Merged PRs**: 4461 · **Open PRs**: 647 · **Closed issues**: 1352 · **Open issues**: 403 · **Commits**: 4682
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 2 | 59 | 0 | 24 | 2 |
-| last60d | 2026-10-19 | 0 | 5 | 99 | 0 | 41 | 6 |
-| 90d | 2026-09-19 | 0 | 49 | 167 | 0 | 58 | 39 |
-| last180d | 2026-06-21 | 0 | 230 | 321 | 3 | 99 | 195 |
-| 360d | 2025-12-23 | 19 | 966 | 495 | 33 | 171 | 861 |
-| last720d | 2024-12-28 | 67 | 2899 | 590 | 247 | 279 | 2664 |
+| 30d | 2026-11-19 | 0 | 2 | 60 | 0 | 22 | 2 |
+| last60d | 2026-10-20 | 0 | 5 | 96 | 0 | 35 | 6 |
+| 90d | 2026-09-20 | 0 | 49 | 166 | 0 | 56 | 39 |
+| last180d | 2026-06-22 | 0 | 225 | 321 | 3 | 97 | 195 |
+| 360d | 2025-12-24 | 19 | 962 | 496 | 33 | 169 | 861 |
+| last720d | 2024-12-29 | 67 | 2899 | 590 | 247 | 277 | 2664 |
+
+## Distribution status
+
+Reported by **37** distros on [repology.org](https://repology.org/project/chroma). **9** are ✅ on the latest upstream release, **28** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.19` | ⚠️ outdated |
+| Debian 14 | `1.19` | ⚠️ outdated |
+| Debian 13 | `1.19` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.19` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `1.19` | ⚠️ outdated |
+| Fedora rawhide | `1.21` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +86,4 @@ Install metadata for chroma lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T06:23:15Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:59:18Z._
