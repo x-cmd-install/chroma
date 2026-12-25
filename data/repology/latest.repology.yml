@@ -1,3 +1,15 @@
+- repo: aur
+  srcname: chroma
+  binname: chroma
+  visiblename: chroma
+  version: "1.20"
+  origversion: 1.20-1
+  status: outdated
+  summary: Abstract puzzle game.
+  maintainers:
+    - vikits@aur
+  licenses:
+    - GPL
 - repo: alt_p11
   srcname: chroma
   binnames:
@@ -32,18 +44,6 @@
     - GPLv2
   categories:
     - Games/Puzzles
-- repo: aur
-  srcname: chroma
-  binname: chroma
-  visiblename: chroma
-  version: "1.20"
-  origversion: 1.20-1
-  status: outdated
-  summary: Abstract puzzle game.
-  maintainers:
-    - vikits@aur
-  licenses:
-    - GPL
 - repo: debian_12
   subrepo: bookworm/main
   srcname: chroma
@@ -288,7 +288,7 @@
   categories:
     - Amusements/Games/Action/Arcade
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: chroma
   binnames:
     - chroma-data
@@ -303,7 +303,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: chroma
   binnames:
     - chroma-data
@@ -535,3 +535,15 @@
     - anakin@pobox.com
   categories:
     - universe/misc
+- repo: vaur
+  srcname: chroma
+  binname: chroma
+  visiblename: chroma
+  version: "1.20"
+  origversion: 1.20-1
+  status: outdated
+  summary: Abstract puzzle game.
+  maintainers:
+    - vikits@aur
+  licenses:
+    - GPL
