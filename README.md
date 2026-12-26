@@ -47,35 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 29,939 · **Forks**: 2,693 · **Open issues**: 1,759 · **Contributors**: 196
+- **Stars**: 29,944 · **Forks**: 2,696 · **Open issues**: 1,760 · **Contributors**: 196
 
 ## Totals (cumulative)
 
-- **Releases**: 137 · **Merged PRs**: 4461 · **Open PRs**: 666 · **Closed issues**: 1352 · **Open issues**: 407 · **Commits**: 4682
+- **Releases**: 137 · **Merged PRs**: 4461 · **Open PRs**: 672 · **Closed issues**: 1352 · **Open issues**: 408 · **Commits**: 4682
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 2 | 68 | 0 | 24 | 1 |
-| last60d | 2026-10-26 | 0 | 2 | 103 | 0 | 34 | 3 |
-| 90d | 2026-09-26 | 0 | 42 | 169 | 0 | 55 | 29 |
-| last180d | 2026-06-28 | 0 | 192 | 333 | 3 | 98 | 176 |
-| 360d | 2025-12-30 | 17 | 949 | 514 | 32 | 173 | 857 |
-| last720d | 2025-01-04 | 65 | 2871 | 609 | 241 | 277 | 2639 |
-
-## Distribution status
-
-Reported by **38** distros on [repology.org](https://repology.org/project/chroma). **9** are ✅ on the latest upstream release, **29** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.19` | ⚠️ outdated |
-| Debian 14 | `1.19` | ⚠️ outdated |
-| Debian 13 | `1.19` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `1.19` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `1.19` | ⚠️ outdated |
-| Fedora rawhide | `1.21` | ✅ latest |
+| 30d | 2026-11-26 | 0 | 2 | 72 | 0 | 25 | 1 |
+| last60d | 2026-10-27 | 0 | 2 | 108 | 0 | 33 | 3 |
+| 90d | 2026-09-27 | 0 | 42 | 175 | 0 | 56 | 29 |
+| last180d | 2026-06-29 | 0 | 184 | 338 | 3 | 99 | 176 |
+| 360d | 2025-12-31 | 17 | 948 | 520 | 32 | 173 | 857 |
+| last720d | 2025-01-05 | 65 | 2870 | 615 | 240 | 278 | 2637 |
 
 ## Improve this data
 
@@ -86,4 +73,4 @@ Install metadata for chroma lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T07:07:46Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:49:07Z._
